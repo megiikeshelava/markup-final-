@@ -466,6 +466,9 @@ footer{
         width: 100%;
         margin:0 auto;
     }
+    .logo{
+        gap:8px;
+    }
     
 
     .footer-logo{
